@@ -4,7 +4,7 @@ from PySide6 import QtCore, QtGui, QtSql, QtWidgets
 from list_ui import Ui_Form
 
 try:
-    QString = unicode
+    QString = Unicode
 except NameError:
     # Python 3
     QString = str
@@ -44,7 +44,7 @@ def main():
     window.resize(600, 400)
     window.setWindowTitle('Maygrove Finance System')
     window.show()
-    sys.exit(app.exec_())
+    sys.exit(app.exec())
 
 if __name__ == "__main__":
     main()
